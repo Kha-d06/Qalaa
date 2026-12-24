@@ -16,7 +16,7 @@ or mocked tests don't count.
 | 6 | Cross-platform installer behaviour on physical systems | Pending local verification |
 
 Before each check: download the files and `SHA256SUMS.txt` from
-<https://github.com/Kha-d06/Project-A/releases/latest> and verify them
+<https://github.com/Kha-d06/Qalaa/releases/latest> and verify them
 (README, "Verify a download"). The builds are unsigned previews: expect
 SmartScreen on Windows ("More info" → "Run anyway") and Gatekeeper on macOS
 (right-click → Open, or System Settings → Privacy & Security → "Open Anyway").

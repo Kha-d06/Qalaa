@@ -11,7 +11,7 @@ lives in `.github/workflows/reproducible.yml`.
 Run it yourself:
 
 ```sh
-git clone https://github.com/Kha-d06/Project-A a && git clone https://github.com/Kha-d06/Project-A b   # same commit in both
+git clone https://github.com/Kha-d06/Qalaa a && git clone https://github.com/Kha-d06/Qalaa b   # same commit in both
 mkdir lists && curl -fsSL https://easylist.to/easylist/easylist.txt -o lists/easylist.txt \
             && curl -fsSL https://easylist.to/easylist/easyprivacy.txt -o lists/easyprivacy.txt
 FILTER_LIST_DIR=$PWD/lists a/scripts/reproducibility/build-all.sh a out-a all

@@ -56,7 +56,7 @@ export function systemdUnit(command: LaunchCommand): string {
   return [
     "[Unit]",
     "Description=Qalaa background service",
-    "Documentation=https://github.com/Kha-d06/Project-A",
+    "Documentation=https://github.com/Kha-d06/Qalaa",
     // At most five starts in five minutes; then systemd stops trying until the next login or a manual start.
     "StartLimitIntervalSec=300",
     "StartLimitBurst=5",

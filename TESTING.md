@@ -13,8 +13,8 @@ Check it works: `docker compose version` should print a version.
 ## 2. Get the code
 
 ```bash
-git clone https://github.com/Kha-d06/Project-A.git
-cd Project-A
+git clone https://github.com/Kha-d06/Qalaa.git
+cd Qalaa
 git checkout ccr-87e2e2a2-qw0gbw
 ```
 

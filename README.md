@@ -28,8 +28,8 @@ report a vulnerability.
 > [!WARNING]
 > **Unsigned Preview Build.** Current preview builds are not yet signed with Windows or Apple code-signing certificates. The offline update-signing key ceremony is also pending. Operating systems may display security warnings when installing or launching these builds. Verify downloaded files using the published SHA-256 checksums. Do not interpret checksum verification as proof of publisher identity.
 
-**Latest release:** <https://github.com/Kha-d06/Project-A/releases/latest>
-**Checksums:** `SHA256SUMS.txt` on the same release (<https://github.com/Kha-d06/Project-A/releases/latest/download/SHA256SUMS.txt>)
+**Latest release:** <https://github.com/Kha-d06/Qalaa/releases/latest>
+**Checksums:** `SHA256SUMS.txt` on the same release (<https://github.com/Kha-d06/Qalaa/releases/latest/download/SHA256SUMS.txt>)
 
 Each release page has its release notes, the list of supported systems below,
 and every file with its checksum. `<version>` below is the release's version,

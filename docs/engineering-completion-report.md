@@ -1,6 +1,6 @@
 # Engineering completion report (5 December 2026)
 
-Repository `Kha-d06/Project-A`, branch `ccr-87e2e2a2-qw0gbw`. CI evidence:
+Repository `Kha-d06/Qalaa`, branch `ccr-87e2e2a2-qw0gbw`. CI evidence:
 27 of 27 jobs passed on `837dd71`, `9bcc444` and `86c83ae` (checked through the
 GitHub API, not taken from earlier summaries). **No release has been published.**
 Nothing here was run on physical hardware: "CI" means GitHub-hosted virtual
@@ -213,7 +213,7 @@ real hardware**, **Blocked**, **Pending**.
   - Notes come from `.github/release-notes.md`, which starts with the
     Unsigned Preview notice.
 - **Links:** the README and the website's download page (server-hosted,
-  English and Arabic) link to `https://github.com/Kha-d06/Project-A/releases/latest`
+  English and Arabic) link to `https://github.com/Kha-d06/Qalaa/releases/latest`
   and its `SHA256SUMS.txt`. Both say "Not Found" until the first release.
 - **Tests:**
   - **Locally:** the release-job steps ran against stand-in files; a missing

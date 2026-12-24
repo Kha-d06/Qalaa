@@ -58,7 +58,7 @@ would still lose the CSP nonce; it was not built.
 ## Download links
 
 - **README** "Downloads & Releases" and the **website's download page** link to
-  <https://github.com/Kha-d06/Project-A/releases/latest> and its
+  <https://github.com/Kha-d06/Qalaa/releases/latest> and its
   `SHA256SUMS.txt` (`/releases/latest/download/SHA256SUMS.txt`), never to a
   version-specific file. Both answer "Not Found" until the first release, and
   both say so.
