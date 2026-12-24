@@ -1,0 +1,15 @@
+Qalaa
+Copyright 2026 The Qalaa authors
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Third-party material keeps its own license, including:
+
+- jsQR, in apps/thunderbird/src/vendor (see jsQR.LICENSE there).
+- Lucide icons, in apps/desktop-native/crates/qalaa-command/ui/icons
+  (ISC, see LICENSE.txt there).
+- Slint, the desktop user-interface toolkit, used under the Slint
+  royalty-free license (https://slint.dev), not under Apache-2.0.
+
+Package dependencies are listed in the lockfiles and in the SBOM files
+attached to each release.

@@ -26,8 +26,8 @@ same Rust flags as the reproducibility check.
 | Workflow syntax validated | Yes: YAML parse and `scripts/check-workflows.py` (0 problems) |
 | Release-job scripts tested locally | Yes: the required-file, checksum and notes steps run against stand-in files, including a missing file and a file altered after checksumming (both refused) |
 | Package builds tested | Yes, outside the release workflow: CI job `desktop-package` builds, installs, upgrades and removes the same packages on Ubuntu, Windows and macOS |
-| Release workflow executed | **No.** It runs only for a pushed `v*` tag, which the repository owner decides |
-| Artifacts published and verified | **No.** No release exists yet |
+| Release workflow executed | Yes, for tag `v0.2.0` |
+| Artifacts published and verified | Published: `v0.2.0`, 15 files, unsigned preview. Installation on physical hardware is still pending |
 
 Before the first release: the release signing ceremony (a pinned key in
 `RELEASE_KEYS`) and the Windows and Apple certificates, or the decision to

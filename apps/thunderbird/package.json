@@ -2,6 +2,7 @@
   "name": "@qalaa/thunderbird",
   "version": "0.1.0",
   "private": true,
+  "license": "Apache-2.0",
   "description": "Qalaa for Thunderbird: checks the email you open for scam and phishing signs",
   "type": "module",
   "scripts": {

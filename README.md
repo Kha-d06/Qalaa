@@ -15,13 +15,13 @@ Every result is one of four verdicts, used consistently in the API and the UI:
 
 Nothing is ever reported as "safe".
 
-> **Status: Phases 1–5.** Scanning (links, messages, files, QR codes, websites and
-> Android apps), optional AI explanations, accounts, the dashboard, the Qalaa
-> Protect browser extension, threat-intelligence lookups, community reports with
-> moderation, the admin area, an Arabic interface, an installable mobile web app,
-> personal API keys and Prometheus metrics all work end to end. A native Android
-> app and organisation accounts are not built; see [Roadmap](#roadmap). The code has tests but has not had an
-> independent security review, so it is not yet production-ready.
+> **Status: early preview.** The code has tests but has not had an independent
+> security review, so it is not yet production-ready. Do not rely on it as your
+> only protection.
+
+Qalaa is open source under the [Apache License 2.0](LICENSE). See
+[CONTRIBUTING.md](CONTRIBUTING.md) to help, and [SECURITY.md](SECURITY.md) to
+report a vulnerability.
 
 ## Downloads & Releases
 
@@ -31,8 +31,6 @@ Nothing is ever reported as "safe".
 **Latest release:** <https://github.com/Kha-d06/Project-A/releases/latest>
 **Checksums:** `SHA256SUMS.txt` on the same release (<https://github.com/Kha-d06/Project-A/releases/latest/download/SHA256SUMS.txt>)
 
-No release has been published yet, so both links show "Not Found" until the
-first `v*` tag is released (see [docs/distribution.md](docs/distribution.md)).
 Each release page has its release notes, the list of supported systems below,
 and every file with its checksum. `<version>` below is the release's version,
 for example `0.2.0` for tag `v0.2.0`.
@@ -340,9 +338,9 @@ All settings use the `SENTINEL_` prefix. See [`.env.example`](.env.example) and
 | URLhaus live API | free Auth-Key | No, reported as not configured |
 | ClamAV | none (self-hosted) | Via the `clamav` Compose profile |
 
-Email verification and password reset need an email delivery service, which is
-not implemented yet. The settings page says so instead of pretending to send
-email.
+Email is off by default. To send verification and password-reset messages, set
+`SENTINEL_EMAIL_BACKEND=smtp` and the SMTP settings in `.env` (see
+`.env.example`).
 
 ## Tests and checks
 
@@ -351,26 +349,29 @@ cd services/api && .venv/bin/ruff check . && .venv/bin/mypy app && .venv/bin/pyt
 cd apps/web && npm run lint && npm run typecheck && npm test && npm run build
 ```
 
-- **API: 103 tests.** Auth and CSRF, rate limiting, every verdict path, SSRF (private, metadata and rebinding addresses, redirect loops and limits, redirects to internal hosts), upload limits, archive bombs, path traversal, macros, PDF actions, ClamAV via a stand-in daemon, feed parsing and expiry, history privacy between accounts, export and deletion.
-- **Web: 33 tests.** Verdict wording (never "safe"), the API client, form validation, every report state (scanning, known threat, no known threat, inconclusive, failed, missing), untrusted evidence rendered as text, and open-redirect protection after sign-in.
+- **API:** auth and CSRF, rate limiting, every verdict path, SSRF (private, metadata and rebinding addresses, redirect loops and limits, redirects to internal hosts), upload limits, archive bombs, path traversal, macros, PDF actions, ClamAV via a stand-in daemon, feed parsing and expiry, history privacy between accounts, export and deletion.
+- **Web:** verdict wording (never "safe"), the API client, form validation, every report state (scanning, known threat, no known threat, inconclusive, failed, missing), untrusted evidence rendered as text, and open-redirect protection after sign-in.
 
 CI runs all of this plus migrations against PostgreSQL, `alembic check`,
 `pip-audit` and `npm audit` (`.github/workflows/ci.yml`).
 
 ## Roadmap
 
-1. **Phase 2 (done).** Qalaa Protect browser extension.
-2. **Phase 3 (done).** QR, website and APK analysis, YARA, macro and executable analysis, AI explanations. Download reputation checks shipped with the extension.
-3. **Phase 4 (done).** Threat-intelligence lookups, community reports with moderation, admin area, Arabic interface.
-4. **Phase 5 (done, with gaps).**
-   - **Built:** installable mobile web app with a share target, public API keys, the ThreatFox feed, Prometheus metrics and alerts, and a Firefox build of the extension (experimental, not yet tested in Firefox).
-   - **Not built:** a native Android app (the web app covers sharing and QR scanning on Android) and organisation accounts (marked "if needed later").
+Built so far: the scanning website (English and Arabic), accounts with
+two-factor sign-in, family and team groups, the browser and Thunderbird
+extensions, native desktop apps and an Android app.
 
 **Still to do:**
-- **Email:** verification, password reset and two-factor sign-in, which need an email service.
-- **Arabic:** translated technical findings, policy pages and extension.
-- **Data-store hardening:** a separate least-privilege database role for scan workers.
-- **Review:** an independent security review before production use.
+
+- An independent security review before production use.
+- Code signing for Windows and macOS builds, and the offline update-signing ceremony.
+- Checks on physical hardware ([docs/manual-verification.md](docs/manual-verification.md)).
 
 See [docs/architecture.md](docs/architecture.md),
 [docs/security.md](docs/security.md) and [docs/design.md](docs/design.md).
+
+## License
+
+Copyright 2026 The Qalaa authors. Licensed under the
+[Apache License 2.0](LICENSE). Bundled third-party material keeps its own
+license; see [NOTICE](NOTICE).

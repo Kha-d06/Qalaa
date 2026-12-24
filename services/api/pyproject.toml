@@ -2,6 +2,7 @@
 name = "sentinel-api"
 version = "0.1.0"
 description = "Qalaa scanning API and background workers"
+license = "Apache-2.0"
 requires-python = ">=3.12"
 dependencies = [
     "fastapi>=0.115",

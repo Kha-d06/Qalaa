@@ -2,6 +2,7 @@
   "name": "@sentinel/desktop",
   "version": "0.2.0",
   "private": true,
+  "license": "Apache-2.0",
   "description": "Qalaa's background service: scanning engine and protection, served to the native apps over qalaa-ipc",
   "scripts": {
     "build": "node scripts/build.mjs",
